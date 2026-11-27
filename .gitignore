@@ -1,0 +1,19 @@
+# Secrets & local auth caches (NEVER commit!)
+.env
+.spotify_cache
+.cache*
+
+# Python virtual environments & caches
+.venv/
+.venv-tts/
+__pycache__/
+*.py[cod]
+
+# Downloaded models & local voice reference clips
+models/
+voices/*.wav
+voices/*.mp3
+voices/*.mp4
+voices/*.mkv
+voices/*.webm
+!voices/.gitkeep

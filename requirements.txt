@@ -1,0 +1,7 @@
+google-genai
+vosk
+spotipy
+edge-tts
+python-dotenv
+requests
+yt-dlp
